@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "sections": {
+    "collectionTypes": {
+      "groups": []
+    },
+    "singleTypes": {
+      "groups": [
+        {
+          "parent": null,
+          "name": "Landing Page",
+          "id": "grp_1be7c00014624721826cae97",
+          "children": []
+        }
+      ]
+    }
+  }
+}
